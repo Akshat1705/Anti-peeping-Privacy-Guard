@@ -76,7 +76,7 @@ py --version
 Extract the ZIP file. For example:
 
 ```text
-C:\Users\Ankit\Documents\PrivacyGuardAI
+C:\Users\Akshat\Documents\PrivacyGuardAI
 ```
 
 Do not run the program from inside the ZIP preview.
