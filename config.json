@@ -1,0 +1,23 @@
+{
+  "camera_index": 0,
+  "max_faces": 4,
+  "detection_interval_ms": 80,
+  "peeping_trigger_seconds": 0.8,
+  "no_face_trigger_seconds": 1.5,
+  "safe_release_seconds": 1.5,
+  "emergency_pause_seconds": 10.0,
+  "protect_when_no_face": true,
+  "risk_threshold": 72.0,
+  "min_detection_confidence": 0.5,
+  "min_presence_confidence": 0.5,
+  "min_tracking_confidence": 0.5,
+  "camera_width": 1280,
+  "camera_height": 720,
+  "model_path": "models/face_landmarker.task",
+  "face_detector_model_path": "models/face_detection_yunet_2023mar.onnx",
+  "face_recognizer_model_path": "models/face_recognition_sface_2021dec.onnx",
+  "database_path": "data/privacyguard.db",
+  "identity_match_threshold": 0.363,
+  "identity_check_interval_ms": 400,
+  "min_enroll_samples": 5
+}
